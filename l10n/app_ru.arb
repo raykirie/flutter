@@ -1,0 +1,16 @@
+{
+  "movieCatalog": "Каталог фильмов",
+  "searchMovies": "Поиск фильмов...",
+  "searchHint": "Введите название фильма для поиска",
+  "noMoviesFound": "Фильмы не найдены",
+  "movieDetails": "Детали фильма",
+  "genre": "Жанр",
+  "releaseDate": "Дата выхода",
+  "runtime": "Продолжительность",
+  "director": "Режиссер",
+  "actors": "Актеры",
+  "plot": "Сюжет",
+  "errorOccurred": "Произошла ошибка",
+  "retry": "Повторить",
+  "movieNotFound": "Фильм не найден"
+}

@@ -1,0 +1,16 @@
+{
+  "movieCatalog": "Movie Catalog",
+  "searchMovies": "Search movies...",
+  "searchHint": "Enter movie title to search",
+  "noMoviesFound": "No movies found",
+  "movieDetails": "Movie Details",
+  "genre": "Genre",
+  "releaseDate": "Release Date",
+  "runtime": "Runtime",
+  "director": "Director",
+  "actors": "Actors",
+  "plot": "Plot",
+  "errorOccurred": "Error Occurred",
+  "retry": "Retry",
+  "movieNotFound": "Movie not found"
+}
